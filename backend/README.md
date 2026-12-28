@@ -80,7 +80,7 @@ dotnet build BasketIQ.slnx
 dotnet run --project src/BasketIQ.Api --launch-profile http
 ```
 
-The HTTP profile starts the API at `http://localhost:5001` in Development. Keep the terminal open while checking the API. Press `Ctrl+C` to stop it.
+The `http` profile serves `http://localhost:5001` without HTTPS redirection in Development. The `https` profile redirects HTTP requests to `https://localhost:7265`. Keep the terminal open while checking the API. Press `Ctrl+C` to stop it.
 
 In Development, the [OpenAPI document](http://localhost:5001/openapi/v1.json) is available as JSON. The root path (`/`) returns `404` because the API has no home page.
 
