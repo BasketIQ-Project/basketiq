@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BasketIQ.Api/BasketIQ.Api.csproj" />
+    <Project Path="src/BasketIQ.Application/BasketIQ.Application.csproj" />
+    <Project Path="src/BasketIQ.Domain/BasketIQ.Domain.csproj" />
+    <Project Path="src/BasketIQ.Infrastructure/BasketIQ.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BasketIQ.IntegrationTests/BasketIQ.IntegrationTests.csproj" />
+    <Project Path="tests/BasketIQ.UnitTests/BasketIQ.UnitTests.csproj" />
+  </Folder>
+</Solution>
